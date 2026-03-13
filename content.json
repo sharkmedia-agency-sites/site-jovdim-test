@@ -1,0 +1,273 @@
+{
+  "site_name": "MM-Forestry",
+  "site_url": "https://mm-forestry.sk",
+  "schema_version": "1.0",
+  "theme": {
+    "primary": "#2d6a4f",
+    "secondary": "#f6f4f0",
+    "accent": "#40916c",
+    "dark": "#1b2e20",
+    "light": "#ffffff",
+    "text": "#2d2d2d",
+    "text_light": "#6b7a6e",
+    "card_bg": "#ffffff"
+  },
+  "fonts": {
+    "heading": "Sora",
+    "body": "Inter"
+  },
+  "sections": [
+    {
+      "type": "navigation",
+      "id": "nav_1",
+      "label": "Navigácia",
+      "order": 0,
+      "fields": {
+        "logo_text": "MM-Forestry",
+        "logo_image": "images/logo.jpg",
+        "links": [
+          { "id": "link_1", "label": "Domov", "url": "#hero_1" },
+          { "id": "link_2", "label": "Služby", "url": "#services_1" },
+          { "id": "link_3", "label": "Galéria", "url": "#gallery_1" },
+          { "id": "link_4", "label": "Prečo my", "url": "#features_1" },
+          { "id": "link_5", "label": "Kontakt", "url": "#contact_1" }
+        ],
+        "cta_text": "0951 312 348",
+        "cta_url": "tel:+421951312348"
+      }
+    },
+    {
+      "type": "hero",
+      "id": "hero_1",
+      "label": "Hlavný banner",
+      "order": 1,
+      "page": "home",
+      "fields": {
+        "label": "",
+        "headline": "Profesionálny výrub stromov a kompletná údržba exteriéru",
+        "subheadline": "Rizikový výrub, arboristika, údržba zelene, zemné práce aj stavebné úpravy. Bezplatná obhliadka, férové ceny, kompletný servis od A po Z.",
+        "cta_text": "Zavolajte nám",
+        "cta_url": "tel:+421951312348",
+        "background_image": "images/hero-bg.png"
+      }
+    },
+    {
+      "type": "services_grid",
+      "id": "services_1",
+      "label": "Služby",
+      "order": 2,
+      "page": "home",
+      "fields": {
+        "label": "Čo ponúkame",
+        "headline": "Komplexné služby pre exteriér aj interiér",
+        "subheadline": "Od koruny stromu až po zámkovú dlažbu — postaráme sa o všetko.",
+        "items": [
+          {
+            "id": "svc_1",
+            "title": "Výrub rizikových stromov",
+            "description": "Bezpečný výrub nebezpečných a suchých stromov pri domoch, cestách a vedeniach.",
+            "icon": "tree-pine"
+          },
+          {
+            "id": "svc_2",
+            "title": "Arboristika",
+            "description": "Stromolezecké práce, ošetrenie a tvarovanie korún vo výškach.",
+            "icon": "mountain"
+          },
+          {
+            "id": "svc_3",
+            "title": "Orezávanie ovocných stromov",
+            "description": "Tvarovacie, udržiavacie a omlazovacie rezy pre zdravý rast.",
+            "icon": "apple"
+          },
+          {
+            "id": "svc_4",
+            "title": "Údržba zelene",
+            "description": "Kosenie, výsadba a celoročná starostlivosť o záhrady.",
+            "icon": "leaf"
+          },
+          {
+            "id": "svc_5",
+            "title": "Štiepkovanie a odvoz",
+            "description": "Štiepkovanie konárov na mieste, odvoz dreva a upratanie.",
+            "icon": "axe"
+          },
+          {
+            "id": "svc_6",
+            "title": "Zemné a výkopové práce",
+            "description": "Výkopy pre základy, prípojky, búracie práce a terénne úpravy.",
+            "icon": "hard-hat"
+          },
+          {
+            "id": "svc_7",
+            "title": "Zámková dlažba",
+            "description": "Pokládka dlažby, chodníky, príjazdové cesty a terasy.",
+            "icon": "grid-3x3"
+          },
+          {
+            "id": "svc_8",
+            "title": "Fasády a kúpeľne",
+            "description": "Realizácia fasád, obklady kúpeľní a drobné stavebné úpravy.",
+            "icon": "paint-bucket"
+          }
+        ]
+      }
+    },
+    {
+      "type": "gallery",
+      "id": "gallery_1",
+      "label": "Galéria",
+      "order": 3,
+      "page": "home",
+      "fields": {
+        "label": "Galéria",
+        "headline": "Galéria",
+        "subheadline": "Pozrite si ukážky z našej práce.",
+        "items": [
+          {
+            "id": "gal_1",
+            "image": "images/gallery-1.jpg",
+            "alt": "Galéria 1"
+          },
+          {
+            "id": "gal_2",
+            "image": "images/gallery-3.png",
+            "alt": "Galéria 2"
+          },
+          {
+            "id": "gal_3",
+            "image": "images/gallery-2.jpg",
+            "alt": "Galéria 3"
+          },
+          {
+            "id": "gal_4",
+            "image": "images/gallery-5.png",
+            "alt": "Galéria 4"
+          },
+          {
+            "id": "gal_5",
+            "image": "images/gallery-3.jpg",
+            "alt": "Galéria 5"
+          },
+          { "id": "gal_6", "image": "images/gallery-6.png", "alt": "Galéria 6" }
+        ]
+      }
+    },
+    {
+      "type": "features",
+      "id": "features_1",
+      "label": "Prečo my",
+      "order": 4,
+      "page": "home",
+      "fields": {
+        "label": "Prečo si vybrať nás",
+        "headline": "Profesionálny prístup ku každej zákazke",
+        "items": [
+          {
+            "id": "feat_1",
+            "icon": "shield-check",
+            "title": "Bezpečnosť na prvom mieste",
+            "description": "Profesionálne vybavenie a certifikované postupy pre rizikové práce vo výškach."
+          },
+          {
+            "id": "feat_2",
+            "icon": "map-pin",
+            "title": "Po celom Slovensku",
+            "description": "Pôsobíme v Lučenci a okolí, ale realizujeme zákazky po celom Slovensku."
+          },
+          {
+            "id": "feat_3",
+            "icon": "eye",
+            "title": "Obhliadka zadarmo",
+            "description": "Bezplatná obhliadka a cenová ponuka. Prídem, posúdim a dohodneme sa na férovej cene."
+          },
+          {
+            "id": "feat_4",
+            "icon": "users",
+            "title": "Skúsený tím",
+            "description": "Tím profesionálov s dlhoročnými skúsenosťami v arboristike aj stavebníctve."
+          },
+          {
+            "id": "feat_5",
+            "icon": "recycle",
+            "title": "Kompletný servis",
+            "description": "Od obhliadky cez realizáciu až po upratanie a odvoz odpadu — všetko zariadime."
+          },
+          {
+            "id": "feat_6",
+            "icon": "phone-call",
+            "title": "Rýchla komunikácia",
+            "description": "Zavolajte a dohodneme termín. Reagujeme promptne, riešime aj urgentné prípady."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta_banner",
+      "id": "cta_1",
+      "label": "Výzva na akciu",
+      "order": 5,
+      "page": "home",
+      "fields": {
+        "headline": "Máte problém so stromom alebo potrebujete terénne úpravy?",
+        "text": "Prídem, posúdim situáciu a dám vám férovú cenovú ponuku — zadarmo a bez záväzkov.",
+        "cta_text": "Zavolajte: 0951 312 348",
+        "cta_url": "tel:+421951312348",
+        "background_image": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=1920&q=80"
+      }
+    },
+    {
+      "type": "contact",
+      "id": "contact_1",
+      "label": "Kontakt",
+      "order": 6,
+      "page": "home",
+      "fields": {
+        "label": "Kontaktujte nás",
+        "headline": "Dohodnite si obhliadku",
+        "text": "Zavolajte alebo napíšte — radi vám poradíme a pripravíme cenovú ponuku zadarmo.",
+        "phone": "+421 951 312 348",
+        "email": "",
+        "address": "Lučenec, Slovensko",
+        "map_query": "Lučenec",
+        "form_fields": [
+          {
+            "id": "field_1",
+            "type": "text",
+            "label": "Meno",
+            "placeholder": "Vaše meno",
+            "required": true
+          },
+          {
+            "id": "field_2",
+            "type": "tel",
+            "label": "Telefón",
+            "placeholder": "0900 000 000",
+            "required": true
+          },
+          {
+            "id": "field_3",
+            "type": "textarea",
+            "label": "Čo potrebujete",
+            "placeholder": "Popíšte, o akú službu máte záujem...",
+            "required": true
+          }
+        ],
+        "form_submit_text": "Odoslať dopyt"
+      }
+    },
+    {
+      "type": "footer",
+      "id": "footer_1",
+      "label": "Pätička",
+      "order": 7,
+      "page": "home",
+      "fields": {
+        "company_name": "MM-Forestry",
+        "description": "Profesionálny výrub stromov, arboristika, údržba zelene, zemné práce a stavebné úpravy. Lučenec a celé Slovensko.",
+        "copyright": "© 2026 MM-Forestry. Všetky práva vyhradené.",
+        "phone": "+421 951 312 348"
+      }
+    }
+  ]
+}
